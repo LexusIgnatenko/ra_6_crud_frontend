@@ -9,7 +9,10 @@
     "preview": "vite preview",
     "lint": "eslint . --fix"
   },
-  "repository": "https://github.com/LexusIgnatenko/ra_6_crud_frontend.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LexusIgnatenko/ra_6_crud_frontend.git"
+  },
   "homepage": "https://LexusIgnatenko.github.io/ra_6_crud_frontend",
   "author": "LexusIgnatenko",
   "dependencies": {
@@ -33,5 +36,12 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.45.0",
     "vite": "^7.1.7"
+  },
+  "description": "[![Build status](https://ci.appveyor.com/api/projects/status/16nwvmpaoey8766f?svg=true)](https://ci.appveyor.com/project/LexusIgnatenko/ra-6-crud-frontend)",
+  "main": "eslint.config.js",
+  "keywords": [],
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LexusIgnatenko/ra_6_crud_frontend/issues"
   }
 }
