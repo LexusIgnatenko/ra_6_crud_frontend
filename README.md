@@ -1,7 +1,5 @@
 # Домашнее задание к занятию «Жизненный цикл и работа с HTTP»
 
-![CI](https://github.com/LexusIgnatenko/ra_6_crud_frontend/actions/workflows/web.yml/badge.svg)
-
 [![Build status](https://ci.appveyor.com/api/projects/status/16nwvmpaoey8766f?svg=true)](https://ci.appveyor.com/project/LexusIgnatenko/ra-6-crud-frontend)
 
 ---
